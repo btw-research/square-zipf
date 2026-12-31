@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software and include the commit you used."
+title: "Square Zipf"
+type: software
+authors:
+  - family-names: Oak
+    given-names: Nick
+repository-code: "https://github.com/btw-research/square-zipf"
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"

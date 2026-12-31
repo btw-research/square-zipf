@@ -1,0 +1,50 @@
+Square Zipf
+Copyright 2026 Nick Oak
+
+Software
+
+The original software, including tests, original Lean proofs, build
+files and code snippets in the documentation, is source-available under
+the PolyForm Noncommercial License 1.0.0. See LICENSE for the full terms.
+
+Permitted purposes include any noncommercial purpose and use by any
+charitable organization, educational institution, public research
+organization, public safety or health organization, environmental
+protection organization, or government institution, regardless of the
+source of funding or obligations resulting from the funding.
+
+When distributing the software, pass on the terms or their URL and any
+Required Notice lines supplied by the licensor. The patent license covers
+claims the licensor can license or becomes able to license that you would
+infringe by using the software. The Patent Defense clause applies.
+
+For separate commercial software terms, open a non-confidential request
+at https://github.com/btw-research/square-zipf/issues. The issue
+is public. Keep private information out of it.
+
+Writing
+
+The original prose in this project's Markdown
+files is available under Creative Commons Attribution
+4.0 International (CC BY 4.0). You may share and adapt it, including
+commercially. Credit Nick Oak, retain
+the supplied attribution and license information, link to the source and
+license, and indicate changes. Code snippets remain under the software
+terms above.
+
+Source  https://github.com/btw-research/square-zipf
+Terms   https://creativecommons.org/licenses/by/4.0/
+
+Prior work and dependencies
+
+These grants cover only rights held by the licensor. Existing rights and
+prior grants remain intact. Cited work and third-party materials retain
+their own terms. Python and Lean are separate
+dependencies under their own licenses. No third-party package or data
+set is included.
+
+Authorship
+
+Nick Oak is the author. OpenAI Codex assisted with mathematics,
+formalization, software and writing. This release has not been peer
+reviewed.
